@@ -1,0 +1,27 @@
+{
+  "item": {
+    "id": "com.nailong.todo",
+    "restype": "quick_app",
+    "name": "奶龙待办",
+    "description": "腕上待办清单，点一下打勾完成，一键添加喝水、运动、学习等常用事项，数据保存在手表本地。",
+    "preview": [
+      "preview.png"
+    ],
+    "icon": "icon.png",
+    "cover": "cover.png",
+    "author": [
+      {
+        "name": "z6wnhnr27s",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "nailong-todo-v1.0.0.rpk"
+    }
+  },
+  "ext": {}
+}
